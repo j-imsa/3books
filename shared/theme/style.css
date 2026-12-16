@@ -1,0 +1,73 @@
+:root {
+  --vp-font-family-base: 'Vazirmatn Variable', system-ui, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono Variable', 'Vazirmatn Variable', monospace;
+  --code-direction: ltr;
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 2;
+}
+
+* {
+  letter-spacing: 0 !important;
+}
+
+input {
+  font-family: inherit;
+}
+
+.VPHero .text {
+  margin-top: 8px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+code {
+  font-variant-ligatures: none;
+}
+
+.vp-doc div[class*='language-'],
+.vp-doc :not(pre) > code,
+mjx-container {
+  direction: var(--code-direction);
+  unicode-bidi: isolate;
+}
+.vp-doc div[class*='language-'] pre {
+  text-align: start;
+}
+
+.algo {
+  margin: 20px 0;
+  padding: 16px 20px;
+  overflow-x: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  direction: var(--code-direction);
+  text-align: start;
+}
+.algo-title {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.vp-doc .algo ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: line;
+}
+.vp-doc .algo li {
+  display: flex;
+  margin: 0;
+  line-height: 1.9;
+  white-space: nowrap;
+  counter-increment: line;
+}
+.vp-doc .algo li::before {
+  content: counter(line);
+  flex: 0 0 2em;
+  color: var(--vp-c-text-3);
+  font-variant-numeric: tabular-nums;
+}
