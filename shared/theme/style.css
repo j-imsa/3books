@@ -71,3 +71,14 @@ mjx-container {
   color: var(--vp-c-text-3);
   font-variant-numeric: tabular-nums;
 }
+
+.vp-doc .skill-week {
+  margin-top: 4px;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+}
+
+.vp-doc td ul {
+  margin: 0;
+  padding-inline-start: 16px;
+}

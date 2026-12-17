@@ -41,6 +41,10 @@ watch([isDark, () => props.code], render)
 .mermaid-diagram :deep(svg) {
   margin-inline: auto;
 }
+.mermaid-diagram :deep(p) {
+  line-height: inherit;
+  unicode-bidi: plaintext;
+}
 .mermaid-error {
   color: var(--vp-c-danger-1);
   white-space: pre-wrap;

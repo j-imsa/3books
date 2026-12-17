@@ -13,6 +13,7 @@
         <module>java-oop-book/code</module>
         <module>data-structures-book/code</module>
         <module>algorithm-design-book/code</module>
+        <module>companion-book/code</module>
     </modules>
 
     <properties>

@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process'
 import { cpSync, rmSync } from 'node:fs'
 import { resolve } from 'node:path'
 
-const books = ['java-oop-book', 'data-structures-book', 'algorithm-design-book']
+const books = ['java-oop-book', 'data-structures-book', 'algorithm-design-book', 'companion-book']
 const dist = resolve('dist')
 const vitepress = resolve('node_modules/vitepress/bin/vitepress.js')
 

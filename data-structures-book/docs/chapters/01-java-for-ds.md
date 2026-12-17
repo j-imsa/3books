@@ -6,21 +6,18 @@ status: draft
 
 در این فصل:
 
-- جنریک‌ها
-- اینترفیس و کلاس انتزاعی
-- Iterable و Iterator
-- Comparable و Comparator
-- استثناها
+- کلاس جنریک با نوع کران‌دار
+- wildcard
+- نوشتن Iterable و Iterator
+- Comparator روی نوع جنریک
 
-## جنریک‌ها
+## کلاس جنریک با نوع کران‌دار
 
-## اینترفیس و کلاس انتزاعی
+## wildcard
 
-## Iterable و Iterator
+## نوشتن Iterable و Iterator
 
-## Comparable و Comparator
-
-## استثناها
+## Comparator روی نوع جنریک
 
 ## تست کنکور
 

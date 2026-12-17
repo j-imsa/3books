@@ -4,6 +4,24 @@ status: draft
 
 # ۹. مدیریت خطا و استثنا
 
+در این فصل:
+
+- try و catch
+- استثنای checked و unchecked
+- استثنای خودمان
+- try-with-resources
+- خواندن stack trace
+
+## try و catch
+
+## استثنای checked و unchecked
+
+## استثنای خودمان
+
+## try-with-resources
+
+## خواندن stack trace
+
 ## خلاصه
 
 ## تمرین‌ها

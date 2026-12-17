@@ -6,12 +6,15 @@ status: draft
 
 در این فصل:
 
-- branch و merge و pull request
 - ساخت نسخه‌ی اجرایی با jpackage
-
-## branch و merge و pull request
+- شماره‌ی نسخه و GitHub Release
+- ارائه و دمو
 
 ## ساخت نسخه‌ی اجرایی با jpackage
+
+## شماره‌ی نسخه و GitHub Release
+
+## ارائه و دمو
 
 ## خلاصه
 

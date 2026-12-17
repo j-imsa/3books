@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import rtlcss from 'postcss-rtlcss'
 import { fences } from './fences'
+import { skillLinks } from './skills'
 
 export type Entry = string | { text: string; items: Entry[] }
 
@@ -11,6 +12,7 @@ export interface Book {
   title: string
   description: string
   start: string
+  course?: false
   contents: Entry[]
 }
 
@@ -19,7 +21,8 @@ const author = 'ایمان صالحی'
 const series = [
   { slug: 'java-oop-book', title: 'شی‌گرایی با جاوا' },
   { slug: 'data-structures-book', title: 'ساختمان داده‌ها' },
-  { slug: 'algorithm-design-book', title: 'طراحی الگوریتم‌ها' }
+  { slug: 'algorithm-design-book', title: 'طراحی الگوریتم‌ها' },
+  { slug: 'companion-book', title: 'کتاب همراه' }
 ]
 
 const sitePath = process.env.BASE_PATH ?? ''
@@ -65,7 +68,10 @@ export function defineBook(book: Book, docs: URL) {
     markdown: {
       math: true,
       lineNumbers: true,
-      config: (md) => fences(md),
+      config: (md) => {
+        fences(md)
+        skillLinks(md, `${sitePath}/companion-book/`)
+      },
       container: {
         tipLabel: 'نکته',
         infoLabel: 'اطلاعات',
@@ -88,7 +94,7 @@ export function defineBook(book: Book, docs: URL) {
     themeConfig: {
       nav: [
         { text: 'شروع مطالعه', link: `/${book.start}` },
-        { text: 'طرح درس', items: course },
+        ...(book.course === false ? [] : [{ text: 'طرح درس', items: course }]),
         {
           text: 'کتاب‌های مجموعه',
           items: [{ slug: '', title: 'صفحه‌ی اصلی مجموعه' }, ...series].map((b) => ({
@@ -99,7 +105,7 @@ export function defineBook(book: Book, docs: URL) {
         }
       ],
       sidebar: [
-        { text: 'درباره‌ی درس', collapsed: true, items: course },
+        ...(book.course === false ? [] : [{ text: 'درباره‌ی درس', collapsed: true, items: course }]),
         ...book.contents.map(toSidebar)
       ],
       outline: { level: [2, 3], label: 'در این صفحه' },

@@ -22,8 +22,6 @@ status: draft
 
 <<< @/../code/src/main/java/ch03/BinarySearch.java
 
-هزینه در بدترین حالت از رابطه‌ی $T(n) = T(n/2) + \Theta(1)$ به‌دست می‌آید که جواب آن $\Theta(\lg n)$ است.
-
 ## تبدیل بازگشت به تکرار
 
 ## تست کنکور

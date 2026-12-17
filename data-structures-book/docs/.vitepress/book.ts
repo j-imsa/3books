@@ -7,7 +7,7 @@ export const book: Book = {
   start: 'chapters/01-java-for-ds',
   contents: [
     {
-      text: 'بخش اول: مرور برنامه‌سازی پیشرفته برای ساختمان داده',
+      text: 'بخش اول: جاوای بیشتر برای ساختمان داده',
       items: [
         'chapters/01-java-for-ds',
         'chapters/02-adt',

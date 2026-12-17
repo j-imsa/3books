@@ -6,11 +6,15 @@ status: draft
 
 در این فصل:
 
+- جنریک
 - List
 - Set
 - Map
 - Iterator
 - Comparable و Comparator
+- نقش hashCode در HashMap
+
+## جنریک
 
 ## List
 
@@ -21,6 +25,8 @@ status: draft
 ## Iterator
 
 ## Comparable و Comparator
+
+## نقش hashCode در HashMap
 
 ## خلاصه
 

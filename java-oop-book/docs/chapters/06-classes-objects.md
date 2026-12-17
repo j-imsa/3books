@@ -8,14 +8,20 @@ status: draft
 
 - سازنده
 - this
+- ارجاع و null
 - static
 - پکیج و سطح دسترسی
 - کپسوله‌سازی
 - record
+- enum
+- ArrayList در یک نگاه
+- نوشتن اولین تست
 
 ## سازنده
 
 ## this
+
+## ارجاع و null
 
 ## static
 
@@ -38,6 +44,12 @@ classDiagram
 <<< @/../code/src/main/java/ch06/BankAccount.java
 
 ## record
+
+## enum
+
+## ArrayList در یک نگاه
+
+## نوشتن اولین تست
 
 ## خلاصه
 

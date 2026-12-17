@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { createServer } from 'vite'
 
-const books = ['java-oop-book', 'data-structures-book', 'algorithm-design-book']
+const books = ['java-oop-book', 'data-structures-book', 'algorithm-design-book', 'companion-book']
 const host = '127.0.0.1'
 const firstPort = 51730
 const vitepress = resolve('node_modules/vitepress/bin/vitepress.js')

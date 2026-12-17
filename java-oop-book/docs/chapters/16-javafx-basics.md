@@ -10,7 +10,7 @@ status: draft
 - چیدمان
 - رویداد
 - FXML
-- Maven یا Gradle
+- اجرا با پلاگین Maven
 
 ## Stage و Scene
 
@@ -20,7 +20,7 @@ status: draft
 
 ## FXML
 
-## Maven یا Gradle
+## اجرا با پلاگین Maven
 
 ## خلاصه
 

@@ -7,11 +7,20 @@ status: draft
 در این فصل:
 
 - لامبدا
+- ارجاع به متد
 - Stream و Optional
+- java.time
+- BigDecimal
 
 ## لامبدا
 
+## ارجاع به متد
+
 ## Stream و Optional
+
+## java.time
+
+## BigDecimal
 
 ## خلاصه
 

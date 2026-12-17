@@ -6,11 +6,14 @@ status: draft
 
 در این فصل:
 
-- JDK
+- JDK، JVM و بایت‌کد
+- خط فرمان
 - محیط IntelliJ
 - گیت و گیت‌هاب مقدماتی
 
-## JDK
+## JDK، JVM و بایت‌کد
+
+## خط فرمان
 
 ## محیط IntelliJ
 

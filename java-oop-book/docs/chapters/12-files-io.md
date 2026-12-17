@@ -7,8 +7,14 @@ status: draft
 در این فصل:
 
 - java.nio.file و ذخیره‌سازی با JSON
+- افزودن کتابخانه با Maven
+- لاگ
 
 ## java.nio.file و ذخیره‌سازی با JSON
+
+## افزودن کتابخانه با Maven
+
+## لاگ
 
 ## خلاصه
 
